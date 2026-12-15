@@ -28,6 +28,7 @@
 
     font-family: "JetBrains Mono", monospace;
     color: var(--text);
+    margin: 0;
 }
 
 body {
@@ -36,15 +37,17 @@ body {
     align-items: center;
     justify-content: center;
     height: 100vh;
-    margin: 0;
 }
 
-div {
+.card {
     background-color: var(--surface0);
+    padding: 10px;
+}
+
+.links {
     display: grid;
     grid-template-columns: auto auto;
     gap: 10px;
-    padding: 10px;
 }
 
 a {
