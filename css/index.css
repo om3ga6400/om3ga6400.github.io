@@ -61,3 +61,7 @@ a {
 a:hover {
     background-color: var(--surface2);
 }
+
+h1 {
+    margin-bottom: 10px;
+}
