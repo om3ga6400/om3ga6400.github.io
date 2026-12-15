@@ -37,6 +37,7 @@ jobs:
         with:
           # Upload entire repository
           path: '.'
+          include-hidden-files: true
   deploy:
     needs: build
     environment:
