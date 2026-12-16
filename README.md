@@ -1,1 +1,4 @@
-# om3ga6400.github.io
+### Credits 
+
+- [Prettier](https://prettier.io/)
+- [Google Fonts](https://fonts.google.com/)
