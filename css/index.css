@@ -33,11 +33,11 @@
 }
 
 body {
-    background-color: var(--base);
     display: grid;
     align-items: center;
     justify-content: center;
     height: 100vh;
+    overflow: hidden;
 }
 
 .card {
@@ -64,4 +64,11 @@ a:hover {
 
 h1 {
     margin-bottom: 10px;
+}
+
+#tsparticles {
+    position: absolute;
+    z-index: -1;
+    width: 125vw;
+    height: 125vh;
 }
