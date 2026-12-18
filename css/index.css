@@ -66,6 +66,7 @@ h1 {
     margin-bottom: 10px;
 }
 
+/* we do this so that the particles fade out nicely instead of snapping at the edges of the screen */
 #tsparticles {
     position: absolute;
     z-index: -1;
