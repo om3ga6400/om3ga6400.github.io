@@ -1,30 +1,6 @@
 * {
-    --rosewater: #f5e0dc;
-    --flamingo: #f2cdcd;
-    --pink: #f5c2e7;
-    --mauve: #cba6f7;
-    --red: #f38ba8;
-    --maroon: #eba0ac;
-    --peach: #fab387;
-    --yellow: #f9e2af;
-    --green: #a6e3a1;
-    --teal: #94e2d5;
-    --sky: #89dceb;
-    --sapphire: #74c7ec;
-    --blue: #89b4fa;
-    --lavender: #b4befe;
-    --text: #cdd6f4;
-    --subtext1: #bac2de;
-    --subtext0: #a6adc8;
-    --overlay2: #9399b2;
-    --overlay1: #7f849c;
-    --overlay0: #6c7086;
-    --surface2: #585b70;
-    --surface1: #45475a;
-    --surface0: #313244;
-    --base: #1e1e2e;
-    --mantle: #181825;
-    --crust: #11111b;
+    --paper: #f1e9d2;
+    --text: #000000;
 
     font-family: "JetBrains Mono", monospace;
     color: var(--text);
@@ -37,12 +13,24 @@ body {
     align-items: center;
     justify-content: center;
     height: 100vh;
-    overflow: hidden;
+
+    background-image: url("/assets/background.jpg");
+    background-position: center;
+    background-size: cover;
 }
 
 .card {
-    background-color: var(--surface0);
+    position: relative;
     padding: 10px;
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    inset: -10px;
+    background-color: var(--paper);
+    filter: url(#rip);
+    z-index: -1;
 }
 
 .links {
@@ -52,24 +40,11 @@ body {
 }
 
 a {
-    border: 2px var(--surface2) solid;
-    background-color: var(--surface1);
     text-decoration: none;
     font-size: 20px;
-}
-
-a:hover {
-    background-color: var(--surface2);
+    padding: 0 50px;
 }
 
 h1 {
     margin-bottom: 10px;
-}
-
-/* we do this so that the particles fade out nicely instead of snapping at the edges of the screen */
-#tsparticles {
-    position: absolute;
-    z-index: -1;
-    width: 125vw;
-    height: 125vh;
 }
