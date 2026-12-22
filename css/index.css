@@ -31,6 +31,9 @@ body {
     background-color: var(--paper);
     filter: url(#rip);
     z-index: -1;
+    background-image: url("/assets/crinkle.jpg");
+    background-size: cover;
+    background-blend-mode: multiply;
 }
 
 .links {

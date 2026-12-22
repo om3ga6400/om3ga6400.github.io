@@ -7,10 +7,10 @@
         <svg width="0" height="0" style="position: absolute">
             <filter id="rip">
                 <feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="3" />
-                <feDisplacementMap in="SourceGraphic" scale="15" />
+                <feDisplacementMap in="SourceGraphic" scale="25" result="torn" />
+                <feComposite in="SourceGraphic" in2="torn" operator="atop" />
             </filter>
         </svg>
-
         <div class="card">
             <h1>om3ga6400</h1>
             <div class="links">
