@@ -7,9 +7,13 @@
         <title>om3ga6400</title>
     </head>
     <body>
-        <script src="https://cdn.jsdelivr.net/npm/@tsparticles/slim@4/tsparticles.slim.bundle.min.js"></script>
-        <div id="tsparticles"></div>
-        <script src="js/index.js"></script>
+        <svg width="0" height="0" style="position: absolute">
+            <filter id="rip">
+                <feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="3" />
+                <feDisplacementMap in="SourceGraphic" scale="15" />
+            </filter>
+        </svg>
+
         <div class="card">
             <h1>404</h1>
             <p>Page not found</p>
