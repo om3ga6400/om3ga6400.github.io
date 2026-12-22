@@ -2,10 +2,10 @@
     --paper: #f1e9d2;
     --text: #000000;
 
-    font-family: "JetBrains Mono", monospace;
     color: var(--text);
     margin: 0;
     text-align: center;
+    font-weight: normal;
 }
 
 body {
