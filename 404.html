@@ -1,0 +1,22 @@
+<html>
+    <head>
+        <link rel="icon" href="/assets/icon.png" />
+        <link rel="stylesheet" href="/css/index.css" />
+        <title>om3ga6400 | home</title>
+    </head>
+    <body>
+        <span class="prompt">❯</span> ls <span class="page"></span>
+        <section>ls: cannot access '<span class="page"></span>': No such file or directory</section>
+        <span class="prompt">❯</span> ls options/
+        <section>
+            <a href="/">home</a>
+            <a onclick="history.back()">back</a>
+        </section>
+        <span class="path">~</span> <span class="prompt">❯</span>
+        <script>
+            document.querySelectorAll(".page").forEach((el) => {
+                el.textContent = window.location.pathname;
+            });
+        </script>
+    </body>
+</html>
