@@ -64,6 +64,7 @@ main {
 a {
     color: var(--mauve);
     text-decoration: none;
+    cursor: pointer;
 }
 
 a:hover {
